@@ -14,7 +14,7 @@ setuptools.setup(
     packages=setuptools.find_packages(),
     install_requires=[
         "hyperopt",
-        "lightgbm==2.3.0",
+        "lightgbm==4.7.0",
         "joblib",
         "pandas",
         ],
